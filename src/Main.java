@@ -15,7 +15,7 @@ public class Main {
         // Encender el coche
         coche.arrancar();
         // Cambiar el color del coche
-        coche.setColor("Verde");
+        coche.setColor("Rojo");
         System.out.println("Nuevo color: " + coche.getColor());
         // Apagar el coche
         coche.apagar();
