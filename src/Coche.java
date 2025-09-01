@@ -4,7 +4,7 @@ public class Coche {
     private String color;
     private boolean encendido  ;
 
-// constructor
+    // constructor
     public Coche(String marca, String modelo, String color) {
         this.marca = marca;
         this.modelo = modelo;
@@ -44,5 +44,7 @@ public class Coche {
     }
 
 
+    public void setColor(String Colorn) {
+        this.color=Colorn;
     }
 }
